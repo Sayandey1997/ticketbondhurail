@@ -1,0 +1,131 @@
+.counter-section {
+  background: #cbcfdf;
+  padding: 50px 0 60px 0;
+  color: #fff;
+  text-align: center;
+}
+
+/* .counter-head {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  position: relative;
+} */
+
+.counter-head:after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #2088f4;
+  margin: 14px auto 0 auto;
+  border-radius: 3px;
+}
+/* 
+.counter-subhead {
+  color: #f7f9ff;
+  font-size: 1rem;
+  margin-bottom: 34px;
+} */
+
+.counter-head,
+.counter-subhead {
+  width: 100%;
+  text-align: center; /* can change to left if you want it fully left aligned */
+  padding: 0 20px; /* prevents text from touching screen edge */
+  box-sizing: border-box;
+}
+
+
+.counters-row {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+.stat-card {
+  min-width: 140px;
+}
+
+.stat-num {
+  font-size: 2.7rem;
+  font-weight: 900;
+  color: #2088f4;
+  margin-bottom: 6px;
+}
+
+.stat-label {
+  font-size: 1.07rem;
+  color: #e3eaf7;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .counters-row { gap: 30px; }
+  .stat-num { font-size: 2rem; }
+}
+
+.counter-section {
+  width: 100vw;
+ background: #0a74da; /* Bengal blue */
+  padding: 50px 0 60px 0;
+  color: #fff;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.counter-head {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  position: relative;
+}
+
+.counter-head:after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #2088f4;
+  margin: 14px auto 0 auto;
+  border-radius: 3px;
+}
+
+.counter-subhead {
+  color: #f9fafc;
+  font-size: 1rem;
+  margin-bottom: 34px;
+}
+
+.counters-row {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+  width: 100vw;
+}
+
+.stat-card {
+  min-width: 140px;
+}
+
+.stat-num {
+  font-size: 2.7rem;
+  font-weight: 900;
+  color: #e6e9ec;
+  margin-bottom: 6px;
+}
+
+.stat-label {
+  font-size: 1.07rem;
+  color: #e3eaf7;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .counters-row { gap: 30px; }
+  .stat-num { font-size: 2rem; }
+}

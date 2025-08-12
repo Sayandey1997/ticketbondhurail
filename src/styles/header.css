@@ -1,0 +1,239 @@
+.nav-header {
+  width: 100%;
+  background: linear-gradient(90deg, #04407a 0%, #22a5cf 100%);
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 38px;
+  background: transparent;
+}
+
+.nav-logo img {
+  /* height: 44px; */
+  height: 80px;   /* Increased from 50px to 80px for better visibility */
+  width: auto;
+  cursor: pointer;
+  display: block;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-menu li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.nav-menu li a:hover {
+  color: #ffd430;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-icon {
+  cursor: pointer;
+  color: white;
+  transition: color 0.2s;
+}
+
+.nav-icon:hover {
+  color: #ffd430;
+}
+
+.mobile-menu-icon {
+  display: none; /* Show for mobile w/ media query */
+}
+
+.header-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 0 0 0;
+  gap: 36px;
+}
+
+.banner-video .train-video {
+  border-radius: 10px;
+  width: 340px;
+  height: 220px;
+  object-fit: cover;
+  box-shadow: 0px 6px 30px #00000022;
+}
+
+.banner-image .train-image {
+  border-radius: 12px;
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  box-shadow: 0px 6px 30px #00000022;
+}
+
+@media (max-width: 900px) {
+  .header-banner {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px 12px;
+  }
+  .nav-menu {
+    gap: 18px;
+  }
+  .nav-logo img {
+    height: 38px;
+  }
+  .mobile-menu-icon {
+    display: block;
+  }
+}
+
+
+.header-banner {
+  position: relative;
+  width: 100vw;
+  height: 340px;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-full-video {
+  object-fit: cover;
+  width: 100vw;
+  height: 100%;
+  min-height: 340px;
+  z-index: 1;
+}
+
+.banner-image-overlay {
+  position: absolute;
+  right: 40px;
+  bottom: 32px;
+  z-index: 2;
+}
+
+.banner-overlay-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0px 4px 24px #0003;
+  border: 2px solid #fff;
+}
+
+
+.nav-header {
+  width: 100vw;
+  background: linear-gradient(90deg, #04407a 0%, #22a5cf 100%);
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 38px;
+  background: transparent;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-menu li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.nav-menu li a:hover { color: #ffd430; }
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.mobile-menu-icon { display: none; }
+
+.header-hero {
+  position: relative;
+  width: 100vw;
+  height: 350px;
+  overflow: hidden;
+}
+
+.header-hero-img {
+  width: 100vw;
+  height: 350px;
+  object-fit: cover;
+  filter: brightness(0.55) grayscale(0.08);
+  display: block;
+}
+
+.header-hero-overlay {
+  position: absolute;
+  left: 0; right: 0; top: 0; bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-left: 8vw;
+  color: #fff;
+}
+
+.header-hero-overlay h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0 0 17px 0;
+}
+
+.branding {
+  color: #ffd430;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.cta-line {
+  font-size: 1.2rem;
+  font-weight: 500;
+  background: rgba(0, 0, 0, 0.34);
+  padding: 8px 22px;
+  border-radius: 12px;
+}
+
+@media (max-width: 900px) {
+  .header-hero, .header-hero-img { height: 200px; }
+  .header-hero-overlay h1 { font-size: 1.3rem; }
+  .cta-line { font-size: 0.9rem; padding: 5px 12px; }
+  .header-hero-overlay { padding-left: 6vw; }
+}
+.logo-img {
+  height: 80px;
+  width: 60px;
+  cursor: pointer;
+}
